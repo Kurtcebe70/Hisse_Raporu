@@ -15,7 +15,7 @@
   "tez_uyarilari": [
    "Trend skoru 40 altı"
   ],
-  "bilanco_gun": 51,
+  "bilanco_gun": 50,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -35,7 +35,7 @@
   "tez_uyarilari": [
    "Trend skoru 40 altı"
   ],
-  "bilanco_gun": 41,
+  "bilanco_gun": 40,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -53,7 +53,7 @@
   "ozet": "AVGO karne puanı 89/100, trend skoru 50/100 (Toparlanma denemesi). Adil değer harmanı 416,69 $ — fiyata göre +%19,1 (güven 58/100). Analistlerin %94'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 56,
+  "bilanco_gun": 55,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -71,7 +71,7 @@
   "ozet": "TSM karne puanı 84/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 560,00 $ — fiyata göre +%76,4 (güven 70/100). Analistlerin %95'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 22,
+  "bilanco_gun": 21,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -89,7 +89,7 @@
   "ozet": "SPCX karne puanı 77/100, trend skoru 50/100 (Yükseliş (kısa geçmiş)). Adil değer harmanı 188,07 $ — fiyata göre +%26,0 (güven 39/100). Analistlerin %79'i 'Al' diyor.",
   "tez": true,
   "tez_uyarilari": [],
-  "bilanco_gun": 40,
+  "bilanco_gun": 39,
   "trend_uyarilari": [
    "İşlem geçmişi kısa (129 gün) — 200 günlük ortalama ve bazı trend ölçüleri hesaplanamıyor"
   ],
@@ -111,7 +111,7 @@
   "tez_uyarilari": [
    "Trend skoru 40 altı"
   ],
-  "bilanco_gun": 36,
+  "bilanco_gun": 35,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -153,7 +153,7 @@
   "tez_uyarilari": [
    "Trend skoru 40 altı"
   ],
-  "bilanco_gun": 52,
+  "bilanco_gun": 51,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -165,13 +165,13 @@
   "karne": 57,
   "trend": 30,
   "asama": "Düşüş",
-  "adil_fark": -23.38,
+  "adil_fark": -23.5,
   "tarih": "2026-12-15",
   "bilanco": "2027-01-21",
-  "ozet": "ISRG karne puanı 57/100, trend skoru 30/100 (Düşüş). Adil değer harmanı 307,84 $ — fiyata göre −%23,4 (güven 33/100). Analistlerin %78'i 'Al' diyor.",
+  "ozet": "ISRG karne puanı 57/100, trend skoru 30/100 (Düşüş). Adil değer harmanı 307,38 $ — fiyata göre −%23,5 (güven 33/100). Analistlerin %78'i 'Al' diyor.",
   "tez": true,
   "tez_uyarilari": [],
-  "bilanco_gun": 27,
+  "bilanco_gun": 26,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -189,7 +189,7 @@
   "ozet": "GEV karne puanı 74/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 1.146,80 $ — fiyata göre +%62,4 (güven 78/100). Analistlerin %84'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 31,
+  "bilanco_gun": 30,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -207,7 +207,7 @@
   "ozet": "PWR karne puanı 64/100, trend skoru 25/100 (Düşüş). Adil değer harmanı 665,46 $ — fiyata göre +%14,5 (güven 77/100). Analistlerin %81'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 47,
+  "bilanco_gun": 46,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -225,7 +225,7 @@
   "ozet": "PLTR karne puanı 85/100, trend skoru 75/100 (Yükseliş (düzeltmede)). Adil değer harmanı 142,80 $ — fiyata göre −%19,8 (güven 29/100). Analistlerin %72'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 34,
+  "bilanco_gun": 33,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -237,13 +237,13 @@
   "karne": 66,
   "trend": 0,
   "asama": "Düşüş",
-  "adil_fark": 91.13,
+  "adil_fark": 90.87,
   "tarih": "2026-12-15",
   "bilanco": "2027-01-27",
-  "ozet": "NOW karne puanı 66/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 147,69 $ — fiyata göre +%91,1 (güven 91/100). Analistlerin %92'i 'Al' diyor.",
+  "ozet": "NOW karne puanı 66/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 147,49 $ — fiyata göre +%90,9 (güven 91/100). Analistlerin %92'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 31,
+  "bilanco_gun": 30,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -258,10 +258,10 @@
   "adil_fark": -43.18,
   "tarih": "2026-12-15",
   "bilanco": "2027-02-04",
-  "ozet": "FTNT karne puanı 74/100, trend skoru 100/100 (Güçlü yükseliş). Adil değer harmanı 97,50 $ — fiyata göre −%43,2 (güven 45/100). Analistlerin %21'i 'Al' diyor.",
+  "ozet": "FTNT karne puanı 74/100, trend skoru 100/100 (Güçlü yükseliş). Adil değer harmanı 97,50 $ — fiyata göre −%43,2 (güven 45/100). Analistlerin %20'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 37,
+  "bilanco_gun": 36,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -279,7 +279,7 @@
   "ozet": "KLAC karne puanı 76/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 183,21 $ — fiyata göre +%38,0 (güven 49/100). Analistlerin %72'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 32,
+  "bilanco_gun": 31,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -297,7 +297,7 @@
   "ozet": "ANET karne puanı 94/100, trend skoru 90/100 (Güçlü yükseliş). Adil değer harmanı 232,04 $ — fiyata göre +%21,8 (güven 74/100). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 40,
+  "bilanco_gun": 39,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -315,7 +315,7 @@
   "ozet": "CRDO karne puanı 83/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 102,65 $ — fiyata göre +%21,8 (güven 70/100). Analistlerin %95'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 56,
+  "bilanco_gun": 55,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -333,7 +333,7 @@
   "ozet": "AMD karne puanı 72/100, trend skoru 25/100 (Düşüş). Adil değer harmanı 542,23 $ — fiyata göre +%30,4 (güven 28/100). Analistlerin %89'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 35,
+  "bilanco_gun": 34,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -345,13 +345,13 @@
   "karne": 91,
   "trend": 45,
   "asama": "Düşüş",
-  "adil_fark": 80.54,
+  "adil_fark": 80.75,
   "tarih": "2026-12-15",
   "bilanco": "2026-12-17",
-  "ozet": "MU karne puanı 91/100, trend skoru 45/100 (Düşüş). Adil değer harmanı 1.341,91 $ — fiyata göre +%80,5 (güven 70/100). Analistlerin %90'i 'Al' diyor.",
+  "ozet": "MU karne puanı 91/100, trend skoru 45/100 (Düşüş). Adil değer harmanı 1.343,44 $ — fiyata göre +%80,8 (güven 70/100). Analistlerin %90'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 2,
+  "bilanco_gun": 1,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -360,16 +360,16 @@
   "ad": "Vistra Corp.",
   "fiyat": 129.4199981689453,
   "gun": 1.43,
-  "karne": 72,
+  "karne": 69,
   "trend": 25,
   "asama": "Düşüş",
-  "adil_fark": 17.34,
+  "adil_fark": 0.74,
   "tarih": "2026-12-15",
   "bilanco": "2027-02-25",
-  "ozet": "VST karne puanı 72/100, trend skoru 25/100 (Düşüş). Adil değer harmanı 151,86 $ — fiyata göre +%17,3 (güven 63/100). Analistlerin %92'i 'Al' diyor.",
+  "ozet": "VST karne puanı 69/100, trend skoru 25/100 (Düşüş). Adil değer harmanı 130,37 $ — fiyata göre +%0,7 (güven 48/100). Analistlerin %92'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 52,
+  "bilanco_gun": 51,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -387,7 +387,7 @@
   "ozet": "CEG karne puanı 65/100, trend skoru 15/100 (Düşüş). Adil değer harmanı 253,28 $ — fiyata göre +%4,5 (güven 30/100). Analistlerin %76'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 51,
+  "bilanco_gun": 50,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -405,7 +405,7 @@
   "ozet": "TER karne puanı 75/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 299,86 $ — fiyata göre +%37,6 (güven 41/100). Analistlerin %78'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 31,
+  "bilanco_gun": 30,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -423,7 +423,7 @@
   "ozet": "CRWD karne puanı 64/100, trend skoru 55/100 (Yükseliş (düzeltmede)). Adil değer harmanı 132,75 $ — fiyata göre −%42,7 (güven 0/100). Analistlerin %80'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 55,
+  "bilanco_gun": 54,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -435,13 +435,13 @@
   "karne": 70,
   "trend": 100,
   "asama": "Güçlü yükseliş",
-  "adil_fark": -49.87,
+  "adil_fark": -49.68,
   "tarih": "2026-12-15",
   "bilanco": "2027-02-16",
-  "ozet": "PANW karne puanı 70/100, trend skoru 100/100 (Güçlü yükseliş). Adil değer harmanı 220,39 $ — fiyata göre −%49,9 (güven 1/100). Analistlerin %80'i 'Al' diyor.",
+  "ozet": "PANW karne puanı 70/100, trend skoru 100/100 (Güçlü yükseliş). Adil değer harmanı 221,23 $ — fiyata göre −%49,7 (güven 0/100). Analistlerin %80'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 45,
+  "bilanco_gun": 44,
   "trend_uyarilari": [
    "Fiyat 200G'nin %45 üstünde — trend olgun/uzamış"
   ],
@@ -461,7 +461,7 @@
   "ozet": "MRVL karne puanı 58/100, trend skoru 20/100 (Düşüş). Adil değer harmanı 165,73 $ — fiyata göre +%11,1 (güven 8/100). Analistlerin %88'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 57,
+  "bilanco_gun": 56,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -479,7 +479,7 @@
   "ozet": "ETN karne puanı 57/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 383,82 $ — fiyata göre +%25,3 (güven 55/100). Analistlerin %75'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 35,
+  "bilanco_gun": 34,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -497,7 +497,7 @@
   "ozet": "SYM karne puanı 69/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 52,79 $ — fiyata göre +%65,3 (güven 73/100). Analistlerin %50'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 34,
+  "bilanco_gun": 33,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -509,13 +509,13 @@
   "karne": 68,
   "trend": 100,
   "asama": "Güçlü yükseliş",
-  "adil_fark": -51.65,
+  "adil_fark": -51.26,
   "tarih": "2026-12-15",
   "bilanco": "2027-02-09",
-  "ozet": "NET karne puanı 68/100, trend skoru 100/100 (Güçlü yükseliş). Adil değer harmanı 166,11 $ — fiyata göre −%51,6 (güven 0/100). Analistlerin %77'i 'Al' diyor.",
+  "ozet": "NET karne puanı 68/100, trend skoru 100/100 (Güçlü yükseliş). Adil değer harmanı 167,44 $ — fiyata göre −%51,3 (güven 0/100). Analistlerin %77'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 40,
+  "bilanco_gun": 39,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -533,7 +533,7 @@
   "ozet": "BE karne puanı 69/100, trend skoru 10/100 (Düşüş). Adil değer harmanı 197,65 $ — fiyata göre +%10,9 (güven 25/100). Analistlerin %59'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 37,
+  "bilanco_gun": 36,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -551,7 +551,7 @@
   "ozet": "INFQ karne puanı 70/100, trend skoru 35/100 (Toparlanma denemesi). Adil değer harmanı 17,00 $ — fiyata göre +%86,8 (güven 70/100). Analistlerin %86'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 76,
+  "bilanco_gun": 75,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -569,7 +569,7 @@
   "ozet": "PL karne puanı 54/100, trend skoru 10/100 (Düşüş). Adil değer harmanı 2,11 $ — fiyata göre −%82,2 (güven 11/100). Analistlerin %64'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 67,
+  "bilanco_gun": 66,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -587,7 +587,7 @@
   "ozet": "KTOS karne puanı 60/100, trend skoru 10/100 (Düşüş). Adil değer harmanı 50,11 $ — fiyata göre +%54,2 (güven 70/100). Analistlerin %96'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 50,
+  "bilanco_gun": 49,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -605,7 +605,7 @@
   "ozet": "AVAV karne puanı 63/100, trend skoru 35/100 (Toparlanma denemesi). Adil değer harmanı 178,55 $ — fiyata göre +%40,0 (güven 64/100). Analistlerin %80'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 55,
+  "bilanco_gun": 54,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -617,13 +617,13 @@
   "karne": 48,
   "trend": 25,
   "asama": "Düşüş",
-  "adil_fark": -18.58,
+  "adil_fark": -22.22,
   "tarih": "2026-12-15",
   "bilanco": "2027-02-23",
-  "ozet": "TEM karne puanı 48/100, trend skoru 25/100 (Düşüş). Adil değer harmanı 44,71 $ — fiyata göre −%18,6 (güven 0/100). Analistlerin %55'i 'Al' diyor.",
+  "ozet": "TEM karne puanı 48/100, trend skoru 25/100 (Düşüş). Adil değer harmanı 42,71 $ — fiyata göre −%22,2 (güven 0/100). Analistlerin %55'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 50,
+  "bilanco_gun": 49,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -641,7 +641,7 @@
   "ozet": "LMT karne puanı 52/100, trend skoru 60/100 (Güçlü yükseliş). Adil değer harmanı 569,69 $ — fiyata göre −%3,1 (güven 73/100). Analistlerin %54'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 30,
+  "bilanco_gun": 29,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -659,7 +659,7 @@
   "ozet": "ASTS karne puanı 61/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 44,50 $ — fiyata göre +%93,7 (güven 70/100). Analistlerin %38'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 54,
+  "bilanco_gun": 53,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -668,16 +668,16 @@
   "ad": "NuScale Power Corporation",
   "fiyat": 2.7200000286102295,
   "gun": -2.16,
-  "karne": 36,
+  "karne": 48,
   "trend": 0,
   "asama": "Düşüş",
-  "adil_fark": null,
+  "adil_fark": 83.82,
   "tarih": "2026-12-15",
   "bilanco": "2027-02-25",
-  "ozet": "SMR karne puanı 36/100, trend skoru 0/100 (Düşüş). Analistlerin %33'i 'Al' diyor.",
+  "ozet": "SMR karne puanı 48/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 5,00 $ — fiyata göre +%83,8 (güven 70/100). Analistlerin %32'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 52,
+  "bilanco_gun": 51,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -695,7 +695,7 @@
   "ozet": "NBIS karne puanı 55/100, trend skoru 10/100 (Düşüş). Analistlerin %75'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 42,
+  "bilanco_gun": 41,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -707,13 +707,13 @@
   "karne": 31,
   "trend": 30,
   "asama": "Düşüş",
-  "adil_fark": -50.0,
+  "adil_fark": -50.02,
   "tarih": "2026-12-15",
   "bilanco": "2027-01-27",
-  "ozet": "TSLA karne puanı 31/100, trend skoru 30/100 (Düşüş). Adil değer harmanı 183,07 $ — fiyata göre −%50,0 (güven 0/100). Analistlerin %45'i 'Al' diyor.",
+  "ozet": "TSLA karne puanı 31/100, trend skoru 30/100 (Düşüş). Adil değer harmanı 183,03 $ — fiyata göre −%50,0 (güven 0/100). Analistlerin %45'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 31,
+  "bilanco_gun": 30,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -731,7 +731,7 @@
   "ozet": "UMAC karne puanı 62/100, trend skoru 0/100 (Düşüş). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 64,
+  "bilanco_gun": 63,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -749,7 +749,7 @@
   "ozet": "ONDS karne puanı 62/100, trend skoru 0/100 (Düşüş). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 69,
+  "bilanco_gun": 68,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -767,7 +767,7 @@
   "ozet": "RCAT karne puanı 54/100, trend skoru 0/100 (Düşüş). Analistlerin %86'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 76,
+  "bilanco_gun": 75,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -785,7 +785,7 @@
   "ozet": "AKAM karne puanı 38/100, trend skoru 50/100 (Toparlanma denemesi). Adil değer harmanı 103,93 $ — fiyata göre −%4,6 (güven 54/100). Analistlerin %60'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 47,
+  "bilanco_gun": 46,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -803,7 +803,7 @@
   "ozet": "EROC karne puanı 76/100, trend skoru 10/100 (Zayıf (kısa geçmiş)). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 70,
+  "bilanco_gun": 69,
   "trend_uyarilari": [
    "İşlem geçmişi kısa (131 gün) — 200 günlük ortalama ve bazı trend ölçüleri hesaplanamıyor"
   ],
@@ -823,7 +823,7 @@
   "ozet": "SECZ karne puanı 51/100, trend skoru 0/100 (Zayıf (kısa geçmiş)). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 56,
+  "bilanco_gun": 55,
   "trend_uyarilari": [
    "İşlem geçmişi kısa (116 gün) — 200 günlük ortalama ve bazı trend ölçüleri hesaplanamıyor"
   ],
@@ -843,7 +843,7 @@
   "ozet": "LPTH karne puanı 52/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 2,64 $ — fiyata göre −%54,2 (güven 70/100). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 42,
+  "bilanco_gun": 41,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -861,7 +861,7 @@
   "ozet": "ONTO karne puanı 70/100, trend skoru 0/100 (Düşüş). Adil değer harmanı 267,01 $ — fiyata göre +%61,7 (güven 52/100). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 47,
+  "bilanco_gun": 46,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -879,7 +879,7 @@
   "ozet": "LUNR karne puanı 53/100, trend skoru 0/100 (Düşüş). Analistlerin %90'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 72,
+  "bilanco_gun": 71,
   "trend_uyarilari": [],
   "kaynak": "liste"
  },
@@ -897,7 +897,7 @@
   "ozet": "ALMU karne puanı 36/100, trend skoru 0/100 (Düşüş). Analistlerin %100'i 'Al' diyor.",
   "tez": null,
   "tez_uyarilari": [],
-  "bilanco_gun": 41,
+  "bilanco_gun": 40,
   "trend_uyarilari": [],
   "kaynak": "liste"
  }
